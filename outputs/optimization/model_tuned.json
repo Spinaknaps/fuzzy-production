@@ -1,0 +1,250 @@
+{
+  "variables": {
+    "utilization": {
+      "range": [
+        40,
+        120
+      ],
+      "terms": {
+        "low": {
+          "shape": "trapezoid",
+          "points": [
+            40,
+            40,
+            60,
+            82
+          ]
+        },
+        "normal": {
+          "shape": "triangle",
+          "points": [
+            70,
+            93,
+            106
+          ]
+        },
+        "high": {
+          "shape": "trapezoid",
+          "points": [
+            96,
+            108,
+            120,
+            120
+          ]
+        }
+      }
+    },
+    "defect_rate": {
+      "range": [
+        0,
+        15
+      ],
+      "terms": {
+        "low": {
+          "shape": "trapezoid",
+          "points": [
+            0,
+            0,
+            3,
+            6
+          ]
+        },
+        "medium": {
+          "shape": "triangle",
+          "points": [
+            4,
+            7,
+            11
+          ]
+        },
+        "high": {
+          "shape": "trapezoid",
+          "points": [
+            8,
+            11,
+            15,
+            15
+          ]
+        }
+      }
+    },
+    "downtime_pct": {
+      "range": [
+        0,
+        30
+      ],
+      "terms": {
+        "low": {
+          "shape": "trapezoid",
+          "points": [
+            0,
+            0,
+            5,
+            11
+          ]
+        },
+        "medium": {
+          "shape": "triangle",
+          "points": [
+            8,
+            14,
+            22
+          ]
+        },
+        "high": {
+          "shape": "trapezoid",
+          "points": [
+            16,
+            23,
+            30,
+            30
+          ]
+        }
+      }
+    },
+    "overdue_orders": {
+      "range": [
+        0,
+        40
+      ],
+      "terms": {
+        "low": {
+          "shape": "trapezoid",
+          "points": [
+            0,
+            0,
+            6,
+            14
+          ]
+        },
+        "medium": {
+          "shape": "triangle",
+          "points": [
+            10,
+            19,
+            29
+          ]
+        },
+        "high": {
+          "shape": "trapezoid",
+          "points": [
+            23,
+            31,
+            40,
+            40
+          ]
+        }
+      }
+    },
+    "staff_availability": {
+      "range": [
+        60,
+        100
+      ],
+      "terms": {
+        "low": {
+          "shape": "trapezoid",
+          "points": [
+            60,
+            60,
+            69,
+            80
+          ]
+        },
+        "medium": {
+          "shape": "triangle",
+          "points": [
+            74,
+            84,
+            94
+          ]
+        },
+        "high": {
+          "shape": "trapezoid",
+          "points": [
+            88,
+            96,
+            100,
+            100
+          ]
+        }
+      }
+    },
+    "energy_overrun": {
+      "range": [
+        -10,
+        30
+      ],
+      "terms": {
+        "low": {
+          "shape": "trapezoid",
+          "points": [
+            -10,
+            -10,
+            0,
+            7
+          ]
+        },
+        "medium": {
+          "shape": "triangle",
+          "points": [
+            3,
+            11,
+            20
+          ]
+        },
+        "high": {
+          "shape": "trapezoid",
+          "points": [
+            15,
+            23,
+            30,
+            30
+          ]
+        }
+      }
+    },
+    "risk_score": {
+      "range": [
+        0,
+        100
+      ],
+      "terms": {
+        "low": {
+          "shape": "trapezoid",
+          "points": [
+            0,
+            0,
+            15,
+            34.99994039139013
+          ]
+        },
+        "moderate": {
+          "shape": "triangle",
+          "points": [
+            20,
+            35.00005960860987,
+            60
+          ]
+        },
+        "high": {
+          "shape": "triangle",
+          "points": [
+            45,
+            60.00005960860987,
+            85
+          ]
+        },
+        "critical": {
+          "shape": "trapezoid",
+          "points": [
+            72,
+            92.99994039139014,
+            100,
+            100
+          ]
+        }
+      }
+    }
+  }
+}
